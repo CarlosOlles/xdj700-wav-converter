@@ -1,0 +1,14 @@
+{
+  "name": "xdj700-wav-converter",
+  "version": "1.0.0",
+  "description": "Convert WAV files that an XDJ-700 may refuse, preserving their metadata",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

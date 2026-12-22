@@ -1,0 +1,8 @@
+.tools/
+node_modules/
+# Run reports contain personal paths, song names, and tags.
+target/
+*.log
+wav-converter-*.processed.jsonl
+# Private working notes.
+BACKLOG.md
