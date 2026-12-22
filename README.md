@@ -41,7 +41,7 @@ Each run prints the path of an HTML report that you can open in a browser to see
 | `WAVE_FORMAT_EXTENSIBLE` header, even with supported audio | Converted; the audio stays bit-identical when it is already 24-bit/44.1 kHz stereo |
 | Corrupt files, or metadata that cannot be verified | Reported as failed; the original is kept |
 
-Converting `WAVE_FORMAT_EXTENSIBLE` files is based on one song that an XDJ-700 refused, where that header was the only difference found. It has not been confirmed on the device.
+Converted files have been confirmed to play on an XDJ-700. They include files that originally had a `WAVE_FORMAT_EXTENSIBLE` header, such as one the player had refused.
 
 Subfolders are included. Only `.wav` files are considered; MP3 and other formats are ignored.
 
